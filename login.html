@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login form</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    body{
+        background-color: aliceblue;
+        margin: 0%;
+    }
+#login{
+      display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+gap: 20px;
+width: 100%;
+max-width: 250px;
+}
+#username,#password,#log{
+    gap: 10px;
+    padding: 10px;
+    width: 300px;
+    box-sizing: border-box;
+   margin: 20px;
+   
+}
+
+
+    </style>
+</head>
+<body>
+    <div id="login">
+     <h1>Login</h1>
+     <form>
+ <input type="text" id="username" placeholder="enter username" required>
+     <input type="password" id="password" placeholder="enter password" required>
+     <button id="log">Login</button>
+     <p>Don't have an account? <a href="index.html">signUp</a></p>
+     </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
